@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tape Calc</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+</head>
+<body>
+
+<main class="wrap">
+
+  <section class="tw" aria-label="Paper tape">
+    <div class="tape" id="tape">
+
+      <div class="th">
+        <span>Paper tape</span>
+        <div>
+          <button id="copy">Copy</button>
+          <button id="tear">Tear off</button>
+        </div>
+      </div>
+
+      <ol id="roll"></ol>
+
+      <div class="tot">
+        <span>Total</span>
+        <span id="tot">0</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="calc" aria-label="Calculator">
+
+    <div class="top">
+      <span>Tape Calc</span>
+      <button id="sc" aria-pressed="true">Scientific</button>
+    </div>
+
+    <div class="lcd">
+      <div id="expr"></div>
+      <div id="res">0</div>
+
+      <div class="flags">
+        <span id="mf" hidden>M</span>
+        <span id="dg">DEG</span>
+      </div>
+    </div>
+
+    <div class="g g5" id="mem"></div>
+    <div class="g g5" id="sci"></div>
+    <div class="g g4" id="main"></div>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
